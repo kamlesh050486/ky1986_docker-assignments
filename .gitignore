@@ -1,0 +1,8 @@
+# node
+frontend/node_modules/
+
+# python
+backend/__pycache__/
+
+# editor
+.vscode/
